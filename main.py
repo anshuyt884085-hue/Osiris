@@ -26,7 +26,7 @@ HEARTBEAT_INTERVAL = 10 * 60
 
 # self-ping URL — Render pe deploy karne ke baad apna URL daal
 # example: "https://mybot.onrender.com"
-SELF_PING_URL = ""   # <-- baad mein daal dena
+SELF_PING_URL = "https://osiris-euww.onrender.com/health"   # <-- baad mein daal dena
 
 # Official group
 OFFICIAL_GROUP_LINK     = "https://t.me/osirisxflert"
